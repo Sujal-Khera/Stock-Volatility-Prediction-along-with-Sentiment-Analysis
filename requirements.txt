@@ -1,0 +1,14 @@
+yfinance
+pandas
+numpy
+matplotlib
+seaborn
+scikit-learn
+arch
+vaderSentiment
+scipy
+openpyxl
+jupyter
+nbformat
+nbconvert
+kagglehub
